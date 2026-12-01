@@ -2,9 +2,7 @@
     "version": 3,
     "rules": [
         {
-            "domain": [
-                "www-cdn.icloud.com.akadns.net"
-            ],
+            "domain": [],
             "domain_suffix": [
                 "apple-icloud.cn",
                 "appleicloud.cn",
@@ -57,6 +55,8 @@
                 "myicloud.net",
                 "mylcloud.net",
                 "wwwicloud.com",
+                "icloud.com.akadns.net",
+                "icloud.com.edgekey.net",
                 "mask-api.icloud.com",
                 "mask-h2.icloud.com",
                 "mask.icloud.com"

@@ -1,0 +1,17 @@
+{
+    "version": 3,
+    "rules": [
+        {
+            "domain": [],
+            "domain_suffix": [
+                "skyworth.com",
+                "skyworthbox.com",
+                "skyworthdigital.com",
+                "skyworthiot.com",
+                "xiaopaitech.com",
+                "coocaa.com",
+                "coocaatv.com"
+            ]
+        }
+    ]
+}
